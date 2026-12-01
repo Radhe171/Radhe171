@@ -16,25 +16,21 @@ Building web applications with JavaScript and React. Solving DSA in C++ and Pyth
 
 </div>
 
-<!-- ==================== ABOUT ==================== -->
-<h2 align="center">👨‍💻 About Me</h2>
+## 👨‍💻 About Me
 
-```js
-const radheshyam = {
-  role:       "B.Tech CSE Student · Full Stack Enthusiast",
-  college:    "Global Engineering College (Batch of 2028)",
-  languages:  ["C", "C++", "Python", "JavaScript"],
-  frontend:   ["HTML", "CSS", "JavaScript", "React"],
-  currently:  ["Building MyNetwork", "Improving KisanMandi", "Learning backend dev"],
-  practising: "Data Structures & Algorithms in C++ and Python",
-  openTo:     ["Internships", "Collaborations", "Open source"],
-  askMeAbout: "JavaScript",
-  reachMe:    "radheshyamborban6@gmail.com",
-  motto:      "Write clean, useful code. Ship it. Learn from it."
-};
-```
+I'm a B.Tech Computer Science student at **Global Engineering College** (Batch of 2028). I enjoy building useful web applications, solving problems with data structures and algorithms, and contributing to open source.
 
-<br>
+| | |
+| --- | --- |
+| 🎓 **Education** | B.Tech CSE, Global Engineering College (2028) |
+| 🔨 **Currently building** | MyNetwork · KisanMandi |
+| 📚 **Currently learning** | Backend development |
+| 🧩 **Practising** | Data Structures & Algorithms in C++ and Python |
+| 🤝 **Open to** | Internships · Collaborations · Open source |
+| 💬 **Ask me about** | JavaScript |
+| 📫 **Reach me** | [radheshyamborban6@gmail.com](mailto:radheshyamborban6@gmail.com) |
+
+---
 
 <!-- ==================== PROJECTS ==================== -->
 <h2 align="center">🚀 Featured Projects</h2>
