@@ -1,11 +1,17 @@
 <!-- ==================== HEADER ==================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Radheshyam%20Borban&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20Web%20Developer%20%7C%20DSA%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Radheshyam%20Borban&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20'28%20%7C%20Full%20Stack%20Enthusiast%20%7C%20Open%20Source%20Contributor&descAlignY=58&descSize=18" width="100%" alt="header" />
 
-<a href="https://github.com/radhe171">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Radheshyam+%F0%9F%91%8B;Building+things+for+the+web+with+JavaScript;Learning+Full-Stack+Development;Solving+DSA+problems+one+day+at+a+time" alt="Typing SVG" />
+<a href="https://myportfolio-sigma-ten-75.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Radheshyam+%F0%9F%91%8B;B.Tech+CSE+Student+%7C+Batch+of+2028;Building+responsive+web+apps+with+JavaScript+%26+React;Solving+DSA+in+C%2B%2B+and+Python;Open+source+contributor+%26+lifelong+learner" alt="Typing SVG" />
 </a>
+
+<br><br>
+
+<a href="https://myportfolio-sigma-ten-75.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-0b0d17?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/radheshyam-borban-a6012333b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://1drv.ms/w/c/bb4efecc2bec052d/IQDQ1lLkYnyyRYHv3QBl3WRnAQTnFjKhs8L1xTrlT2gNNO4?e=idY9h6"><img src="https://img.shields.io/badge/Resume-View-2ea44f?style=for-the-badge&logo=microsoftword&logoColor=white" alt="Resume" /></a>
 
 <br><br>
 
@@ -24,11 +30,12 @@
   <tr>
     <td>
 
-🎓 Computer Science Engineering student<br>
-🔭 Currently working on **[Farmer Web](https://farmer-web.netlify.app/)**<br>
-🌱 Currently learning **Full-Stack Development**<br>
-🧩 Practicing **Data Structures & Algorithms** in C++ and Python<br>
-👯 Open to collaborating on **[Farmer Web](https://farmer-web.netlify.app/)**<br>
+👨‍💻 I'm a **B.Tech Computer Science & Engineering** student at **Global Engineering College** (3rd year, batch of 2028)<br>
+🌐 I build responsive websites with **HTML, CSS, JavaScript and React**<br>
+🧩 I practice problem solving in **C++ and Python** and I'm sharpening my **Data Structures & Algorithms**<br>
+🔭 Currently working on **[KisanMandi (Farmer Web)](https://farmer-web.netlify.app/)** and **[MyNetwork](https://github.com/Radhe171/Mynetwork-)**<br>
+🌱 Currently learning **backend development** and **full-stack projects**<br>
+🤝 Open to **internships, collaborations and open source work**<br>
 💬 Ask me about **JavaScript**<br>
 📫 Reach me at **[kingrb530@gmail.com](mailto:kingrb530@gmail.com)**
 
@@ -38,40 +45,97 @@
 
 <br>
 
-<!-- ==================== FEATURED PROJECT ==================== -->
-<h2 align="center">🚀 Featured Project</h2>
+<!-- ==================== FEATURED PROJECTS ==================== -->
+<h2 align="center">🚀 Featured Projects</h2>
 
-<div align="center">
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
 
-### 🌾 [Farmer Web](https://farmer-web.netlify.app/)
+### 🌾 [KisanMandi (Farmer Web)](https://farmer-web.netlify.app/)
 
-A web platform built with farmers in mind. It is actively in development, and contributors are welcome.
+A digital mandi platform for Indian farmers. It shows crop prices across mandis, verified buyers, weather alerts, market trends and government schemes in **Hindi and English**, so farmers can pick the best market for their crop.
 
-<a href="https://farmer-web.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-Visit-2ea44f?style=for-the-badge&logo=netlify&logoColor=white" alt="Live demo" /></a>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
 
-</div>
+[🔗 Live Demo](https://farmer-web.netlify.app/)
+
+</td>
+    <td width="50%" valign="top">
+
+### 🌐 [MyNetwork](https://github.com/Radhe171/Mynetwork-)
+
+A public networking project to connect people in one place. It is under active development and the full source code is open on GitHub.
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Full%20Stack-0e75b6?style=flat-square" alt="Full Stack" />
+<img src="https://img.shields.io/badge/Open%20Source-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+
+[🔗 View on GitHub](https://github.com/Radhe171/Mynetwork-)
+
+</td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://myportfolio-sigma-ten-75.vercel.app/#projects"><b>See all projects on my portfolio →</b></a>
+</p>
 
 <br>
 
 <!-- ==================== TECH STACK ==================== -->
-<h2 align="center">🛠️ Languages and Tools</h2>
+<h2 align="center">🛠️ Skills & Tools</h2>
+
+<h4 align="center">Languages</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+<h4 align="center">Web Development</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+</p>
+
+<h4 align="center">Tools & Platforms</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+<h4 align="center">Exploring</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+</p>
+
+<br>
+
+<!-- ==================== OPEN SOURCE ==================== -->
+<h2 align="center">🌍 Open Source</h2>
 
 <p align="center">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/></a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="45" height="45"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="45" height="45"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="45" height="45"/></a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="45" height="45"/></a>
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="Django" width="45" height="45"/></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="45" height="45"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="45" height="45"/></a>
-  <a href="https://kubernetes.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="45" height="45"/></a>
-  <a href="https://cloud.google.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="45" height="45"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45"/></a>
+  I contribute to open source to learn from real codebases, collaborate with other developers and improve tools people actually use.<br><br>
+  🐛 <b>Code</b>: bug fixes and small features via pull requests &nbsp;•&nbsp;
+  📝 <b>Docs</b>: clearer READMEs and guides &nbsp;•&nbsp;
+  🤝 <b>Collaboration</b>: issues, Git workflows and code review
+  <br><br>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3ARadhe171"><b>See my pull requests →</b></a>
 </p>
 
 <br>
@@ -100,15 +164,28 @@ A web platform built with farmers in mind. It is actively in development, and co
 
 <br>
 
-<!-- ==================== SOCIALS ==================== -->
-<h2 align="center">🌐 Connect With Me</h2>
+<!-- ==================== CODING PROFILES ==================== -->
+<h2 align="center">💻 Coding Profiles</h2>
 
 <p align="center">
-  <a href="https://linkedin.com/in/radheshyam-borban"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/i_radhe18/"><img src="https://img.shields.io/badge/LeetCode-@i__radhe18-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/kingrb530"><img src="https://img.shields.io/badge/HackerRank-kingrb530-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
+  <a href="https://auth.geeksforgeeks.org/user/kingrv6po"><img src="https://img.shields.io/badge/GeeksforGeeks-kingrv6po-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+</p>
+
+<br>
+
+<!-- ==================== CONTACT ==================== -->
+<h2 align="center">🌐 Let's Connect</h2>
+
+<p align="center">
+  Have a project, internship or open source idea in mind? I'd love to hear from you.
+</p>
+
+<p align="center">
+  <a href="https://myportfolio-sigma-ten-75.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b0d17?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/radheshyam-borban-a6012333b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://instagram.com/i_radhe_x18"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.leetcode.com/i_radhe18"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.hackerrank.com/kingrb530"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
-  <a href="https://auth.geeksforgeeks.org/user/kingrv6po"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
   <a href="mailto:kingrb530@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
