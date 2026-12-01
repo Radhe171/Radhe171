@@ -1,33 +1,20 @@
-<!-- ==================== HEADER ==================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b0d17,50:0e75b6,100:36BCF7&height=260&section=header&text=Radheshyam%20Borban&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Enthusiast%20%E2%80%A2%20Open%20Source%20Contributor%20%E2%80%A2%20DSA%20Grinder&descAlignY=60&descSize=17" width="100%" alt="header" />
+# Radheshyam Borban
 
-<a href="https://myportfolio-sigma-ten-75.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=720&lines=%3E+Hi%2C+I'm+Radheshyam+%F0%9F%91%8B;%3E+B.Tech+CSE+%7C+Batch+of+2028;%3E+Building+with+JavaScript+%26+React;%3E+Solving+DSA+in+C%2B%2B+%26+Python;%3E+Building+a+public+network+in+the+open" alt="Typing SVG" />
-</a>
+**B.Tech CSE (2028) · Full Stack Developer · Open Source Contributor**
 
-<br><br>
-
-<a href="https://myportfolio-sigma-ten-75.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Portfolio-myportfolio--sigma--ten--75.vercel.app-0b0d17?style=for-the-badge&labelColor=0e75b6" alt="Portfolio" /></a>
+Building web applications with JavaScript and React. Solving DSA in C++ and Python.
 
 <br>
 
-<a href="https://www.linkedin.com/in/radheshyam-borban-a6012333b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/i_radhe18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://www.instagram.com/i_radhe_x18/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="mailto:radheshyamborban6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://1drv.ms/w/c/bb4efecc2bec052d/IQDQ1lLkYnyyRYHv3QBl3WRnAQTnFjKhs8L1xTrlT2gNNO4?e=idY9h6"><img src="https://img.shields.io/badge/Resume-2ea44f?style=for-the-badge&logo=microsoftword&logoColor=white" alt="Resume" /></a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Radhe171&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Radhe171?label=Followers&style=flat&logo=github&color=0e75b6" alt="Followers" />
-<img src="https://img.shields.io/github/stars/Radhe171?label=Stars&style=flat&logo=github&color=0e75b6" alt="Stars" />
+<a href="https://myportfolio-sigma-ten-75.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/radheshyam-borban-a6012333b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/i_radhe18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="mailto:radheshyamborban6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://1drv.ms/w/c/bb4efecc2bec052d/IQDQ1lLkYnyyRYHv3QBl3WRnAQTnFjKhs8L1xTrlT2gNNO4?e=idY9h6"><img src="https://img.shields.io/badge/Resume-2ea44f?style=flat-square&logo=microsoftword&logoColor=white" alt="Resume" /></a>
 
 </div>
-
-<br>
 
 <!-- ==================== ABOUT ==================== -->
 <h2 align="center">👨‍💻 About Me</h2>
