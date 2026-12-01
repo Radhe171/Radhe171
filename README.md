@@ -25,7 +25,7 @@
   <a href="mailto:kingrb530@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="35" /></a>
 </p>
 <img align="center" width="100%" alt="divider" src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif">
-<!--===== TECH STACK ===== -->
+<!--===== TECH STACK =====-->
 <h2 align="center">🛠️ Languages and Tools</h2>
 <p align="center">
   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="45" height="45"/></a>
