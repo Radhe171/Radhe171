@@ -1,7 +1,6 @@
 <div align="center">
 
 # Radheshyam Borban
-
 **B.Tech CSE (2028) · Full Stack Developer · Open Source Contributor**
 
 Building web applications with JavaScript and React. Solving DSA in C++ and Python.
