@@ -1,6 +1,7 @@
 <div align="center">
 
-# Radheshyam Borban
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e6f4ff,100:a8d8ff&height=200&section=header&text=Radheshyam%20Borban&fontSize=46&fontColor=0b3d66&fontAlignY=38" width="100%" alt="Radheshyam Borban" />
+
 **B.Tech CSE (2028) · Full Stack Developer · Open Source Contributor**
 
 Building web applications with JavaScript and React. Solving DSA in C++ and Python.
@@ -13,6 +14,7 @@ Building web applications with JavaScript and React. Solving DSA in C++ and Pyth
 <a href="https://1drv.ms/w/c/bb4efecc2bec052d/IQDQ1lLkYnyyRYHv3QBl3WRnAQTnFjKhs8L1xTrlT2gNNO4?e=idY9h6"><img src="https://img.shields.io/badge/Resume-2ea44f?style=flat-square&logo=microsoftword&logoColor=white" alt="Resume" /></a>
 
 </div>
+
 ## 👨‍💻 About Me
 
 I'm a B.Tech Computer Science student at **Global Engineering College** (Batch of 2028). I enjoy building useful web applications, solving problems with data structures and algorithms, and contributing to open source.
@@ -75,7 +77,7 @@ A public networking project that connects people in one place. It is under activ
 <h2 align="center">🛠️ Tech Arsenal</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,nodejs,git,github,vercel,netlify&theme=dark" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,nodejs,git,github,vercel,netlify&theme=light" alt="Skills" />
 </p>
 
 <table align="center">
@@ -141,21 +143,21 @@ A public networking project that connects people in one place. It is under activ
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Radhe171&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Radhe171&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Radhe171&show_icons=true&bg_color=e6f4ff&title_color=0e75b6&text_color=0b3d66&icon_color=0e75b6&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Radhe171&layout=compact&bg_color=e6f4ff&title_color=0e75b6&text_color=0b3d66&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Radhe171&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Radhe171&background=e6f4ff&ring=0e75b6&fire=0e75b6&currStreakNum=0b3d66&sideNums=0b3d66&currStreakLabel=0e75b6&sideLabels=0e75b6&dates=0b3d66&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Radhe171&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Radhe171&bg_color=e6f4ff&color=0b3d66&line=0e75b6&point=0b3d66&area_color=a8d8ff&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 </p>
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Radhe171&theme=onedark&column=7&margin-w=10" alt="Trophies" />
+    <img src="https://github-profile-trophy.vercel.app/?username=Radhe171&theme=flat&column=7&margin-w=10" alt="Trophies" />
   </a>
 </p>
 
@@ -181,6 +183,7 @@ A public networking project that connects people in one place. It is under activ
 
 <h3>Thanks for stopping by! 🤗 If something here helped you, drop a ⭐</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b0d17,50:0e75b6,100:36BCF7&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e6f4ff,100:a8d8ff&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
+
