@@ -32,7 +32,7 @@ I'm a B.Tech Computer Science student at **Global Engineering College** (Batch o
 ---
 
 <p align="center">
-  <img src="https://media.tenor.com/UrnPTaqPEzkAAAAd/developer.gif" alt="developer" width="auto">
+  <img src="https://media.tenor.com/UrnPTaqPEzkAAAAd/developer.gif" alt="developer" width="600">
 </p>
 
 <!-- ==================== PROJECTS ==================== -->
