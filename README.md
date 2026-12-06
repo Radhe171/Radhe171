@@ -122,7 +122,7 @@ A public networking project that connects people in one place. It is under activ
 
 <br>
 <p  align="center">
-  <img src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" alt ="dev" width="100%">
+  <img src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" alt ="dev" width="100%" hight="70%">
 </p>
 
 <!-- ==================== OPEN SOURCE ==================== -->
