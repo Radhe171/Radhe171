@@ -31,6 +31,9 @@ I'm a B.Tech Computer Science student at **Global Engineering College** (Batch o
 
 ---
 
+<image link="https://media.tenor.com/UrnPTaqPEzkAAAAd/developer.gif">
+</image>
+
 <!-- ==================== PROJECTS ==================== -->
 <h2 align="center">🚀 Featured Projects</h2>
 
