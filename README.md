@@ -183,6 +183,11 @@ A public networking project that connects people in one place. It is under activ
 </p>
 
 <br>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" alt="developer" width="100%">
+</p>
+
+
 
 <!-- ==================== FOOTER ==================== -->
 <div align="center">
