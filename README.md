@@ -54,7 +54,6 @@ A digital mandi platform for Indian farmers. It shows crop prices across mandis,
 
 </td>
     <td width="50%" valign="top">
-
 ### 🌐 [MyNetwork](https://github.com/Radhe171/Mynetwork-)
 
 A public networking project that connects people in one place. It is under active development, and the full source code is open on GitHub.
