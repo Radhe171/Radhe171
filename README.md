@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e6f4ff,100:a8d8ff&height=200&section=header&text=Radheshyam%20Borban&fontSize=46&fontColor=0b3d66&fontAlignY=38" width="100%" alt="Radheshyam Borban" />
 
 **B.Tech CSE (2028) · Full Stack Developer · Open Source Contributor**
