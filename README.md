@@ -2,7 +2,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e6f4ff,100:a8d8ff&height=200&section=header&text=Radheshyam%20Borban&fontSize=46&fontColor=0b3d66&fontAlignY=38" width="100%" alt="Radheshyam Borban" />
 **B.Tech CSE (2028) · Full Stack Developer · Open Source Contributor**
 Building web applications with JavaScript and React. Solving DSA in C++ and Python.
-
 <br>
 <a href="https://myportfolio-sigma-ten-75.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/radheshyam-borban-a6012333b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
