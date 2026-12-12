@@ -25,8 +25,7 @@ I'm a B.Tech Computer Science student at **Global Engineering College** (Batch o
 | 💬 **Ask me about** | JavaScript |
 | 📫 **Reach me** | [radheshyamborban6@gmail.com](mailto:radheshyamborban6@gmail.com) |
 
----
-<p align="center">
+---<p align="center">
   <img src="https://media.tenor.com/UrnPTaqPEzkAAAAd/developer.gif" alt="developer" width="70%">
 </p>
 
