@@ -108,7 +108,6 @@ A public networking project that connects people in one place. It is under activ
 </td>
   </tr>
 </table>
-
 <p align="center">
   <b>🌱 Currently learning:</b> Backend (Node.js) &nbsp;•&nbsp; DSA &nbsp;•&nbsp; Full-stack projects
 </p>
