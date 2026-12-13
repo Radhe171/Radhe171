@@ -12,7 +12,6 @@ Building web applications with JavaScript and React. Solving DSA in C++ and Pyth
 </div>
 
 ## 👨‍💻 About Me
-
 I'm a B.Tech Computer Science student at **Global Engineering College** (Batch of 2028). I enjoy building useful web applications, solving problems with data structures and algorithms, and contributing to open source.
 
 | | |
