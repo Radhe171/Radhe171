@@ -141,7 +141,6 @@ A public networking project that connects people in one place. It is under activ
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Radhe171&show_icons=true&bg_color=e6f4ff&title_color=0e75b6&text_color=0b3d66&icon_color=0e75b6&hide_border=true&count_private=true" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Radhe171&layout=compact&bg_color=e6f4ff&title_color=0e75b6&text_color=0b3d66&hide_border=true" alt="Top languages" />
 </p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Radhe171&background=e6f4ff&ring=0e75b6&fire=0e75b6&currStreakNum=0b3d66&sideNums=0b3d66&currStreakLabel=0e75b6&sideLabels=0e75b6&dates=0b3d66&hide_border=true" alt="GitHub streak" />
 </p>
