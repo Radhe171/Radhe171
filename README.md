@@ -8,7 +8,6 @@ Building web applications with JavaScript and React. Solving DSA in C++ and Pyth
 <a href="https://leetcode.com/u/i_radhe18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 <a href="mailto:radheshyamborban6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://1drv.ms/w/c/bb4efecc2bec052d/IQDQ1lLkYnyyRYHv3QBl3WRnAQTnFjKhs8L1xTrlT2gNNO4?e=idY9h6"><img src="https://img.shields.io/badge/Resume-2ea44f?style=flat-square&logo=microsoftword&logoColor=white" alt="Resume" /></a>
-
 </div>
 ## 👨‍💻 About Me
 I'm a B.Tech Computer Science student at **Global Engineering College** (Batch of 2028). I enjoy building useful web applications, solving problems with data structures and algorithms, and contributing to open source.
