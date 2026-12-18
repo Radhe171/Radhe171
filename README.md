@@ -33,7 +33,6 @@ I'm a B.Tech Computer Science student at **Global Engineering College** (Batch o
   <tr>
     <td width="50%" valign="top">
 ### 🌾 [KisanMandi (Farmer Web)](https://farmer-web.netlify.app/)
-
 A digital mandi platform for Indian farmers. It shows crop prices across mandis, verified buyers, weather alerts, market trends and government schemes in **Hindi and English**, so farmers can pick the best market for their crop.
 
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
