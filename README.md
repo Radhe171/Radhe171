@@ -25,8 +25,7 @@ I'm a B.Tech Computer Science student at **Global Engineering College** (Batch o
 ---<p align="center">
   <img src="https://media.tenor.com/UrnPTaqPEzkAAAAd/developer.gif" alt="developer" width="70%">
 </p>
-
-<!-- ==================== PROJECTS ==================== -->
+<!--==================== PROJECTS ==================== -->
 <h2 align="center">🚀 Featured Projects</h2>
 
 <table align="center">
