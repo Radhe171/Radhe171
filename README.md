@@ -37,7 +37,6 @@ A digital mandi platform for Indian farmers. It shows crop prices across mandis,
 <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
-
 [🔗 Live Demo](https://farmer-web.netlify.app/)
 
 </td>
