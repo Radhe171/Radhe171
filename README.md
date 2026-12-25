@@ -128,7 +128,6 @@ A public networking project that connects people in one place. It is under activ
   <a href="https://github.com/pulls?q=is%3Apr+author%3ARadhe171"><b>See my pull requests →</b></a>
 </p>
 <br>
-
 <!-- ==================== GITHUB STATS ==================== -->
 <h2 align="center">📊 GitHub Stats</h2>
 
